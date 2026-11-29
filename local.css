@@ -1,0 +1,120 @@
+/* =========================================
+   ESTILOS DE LA PÁGINA DE LUGAR (local.html)
+   ========================================= */
+.local-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.local-container h1 {
+    color: #0b2545;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.local-card-info {
+    background-color: #f8f9fa;
+    border-left: 6px solid #d4a359;
+    padding: 25px;
+    border-radius: 8px;
+    margin-bottom: 35px;
+}
+
+.local-card-info h2 {
+    color: #0b2545;
+    margin-bottom: 10px;
+    font-size: 1.6rem;
+}
+
+.endereco-texto {
+    font-size: 1.05rem;
+    margin-bottom: 12px;
+    color: #333;
+}
+
+.dica-acesso {
+    background-color: #fff8e6;
+    border: 1px solid #f0d58c;
+    padding: 12px 15px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    color: #664d03;
+    margin-bottom: 20px;
+}
+
+.botoes-gps {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.btn-gps {
+    display: inline-block;
+    padding: 12px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    transition: opacity 0.3s, transform 0.2s;
+}
+
+.btn-gps:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+.btn-gmaps {
+    background-color: #1a73e8;
+}
+
+.btn-waze {
+    background-color: #33ccff;
+    color: #0b2545;
+}
+
+/* Galería de Foto y Video */
+.galeria-local {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.midia-box h3,
+.mapa-box h3 {
+    color: #0b2545;
+    margin-bottom: 12px;
+    font-size: 1.25rem;
+}
+
+.foto-local,
+.video-local {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    background-color: #000;
+}
+
+/* Mapa Responsivo */
+.mapa-responsivo {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 768px) {
+    .galeria-local {
+        grid-template-columns: 1fr;
+    }
+
+    .foto-local,
+    .video-local {
+        height: 240px;
+    }
+}

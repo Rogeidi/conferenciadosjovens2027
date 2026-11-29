@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Local do Evento - Conferência de Jovens 2027</title>
+    <!-- Recuerda usar el mismo nombre de tu CSS (style.css o inicial.css) -->
+    <link rel="stylesheet" href="inicial.css">
+    <link rel="stylesheet" href="local.css">
+</head>
+
+<body>
+
+    <!-- Barra de Navegação -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <span>Estaca Americana | Jovens 2027</span>
+            </div>
+            <button id="menu-toggle" aria-label="Abrir menu">☰</button>
+            <ul id="nav-links" class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="local.html" class="active">Local</a></li>
+                <li><a href="inscricao.html">Inscrição</a></li>
+                <li><a href="perguntas.html">Perguntas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="pagina-interna">
+        <section class="local-container">
+            <h1>Local da Conferência</h1>
+            <p class="subtitulo-form">Conheça o espaço onde viveremos momentos inesquecíveis juntos!</p>
+
+            <!-- Informações Principais do Local -->
+            <div class="local-card-info">
+                <h2>Chácara Recanto da Felicidade</h2>
+                <p class="endereco-texto">
+                    <strong>Endereço:</strong> Rua Benedito de Camargo, 189 – Condomínio Recanto Solar, Nova Odessa -
+                    SP, CEP 13460-000
+                </p>
+                <p class="dica-acesso">
+                    <strong>Dica importante de acesso:</strong> O condomínio fica próximo ao final da Av. Cilos (região
+                    do Parque dos Pinheiros). Como o sinal de celular pode oscilar na área rural, recomendamos iniciar a
+                    rota no GPS antes de sair da cidade.
+                </p>
+
+                <!-- Botões diretos para GPS no celular -->
+                <div class="botoes-gps">
+                    <a href="https://google.com" target="_blank" rel="noopener noreferrer" class="btn-gps btn-gmaps">
+                        📍 Abrir no Google Maps
+                    </a>
+                    <a href="https://waze.com" target="_blank" rel="noopener noreferrer" class="btn-gps btn-waze">
+                        🚗 Ir com Waze
+                    </a>
+                </div>
+            </div>
+
+            <!-- Galeria: Foto e Vídeo do Local -->
+            <div class="galeria-local">
+                <!-- Espaço para Foto -->
+                <div class="midia-box">
+                    <h3>Conheça o Espaço</h3>
+                    <!-- Guarda tu foto dentro de la carpeta img/ como "chacara-foto.jpg" -->
+                    <img src="imagens/chacara_foto.jpeg" alt="Vista da Chácara Recanto da Felicidade"
+                        class="foto-local">
+                </div>
+
+                <!-- Espaço para Vídeo -->
+                <div class="midia-box">
+                    <h3>Tour pelo Local</h3>
+                    <!-- OPCIÓN A: Video guardado en tu carpeta img/ como "chacara-video.mp4" -->
+                    <video controls class="video-local" poster="img/chacara-foto.jpg">
+                        <source src="imagens/chacara_video.mp4" type="video/mp4">
+                        Seu navegador não suporta a reprodução de vídeos.
+                    </video>
+
+                </div>
+            </div>
+
+            <!-- Mapa Interativo do Google Maps -->
+            <div class="mapa-box">
+                <h3>Como Chegar</h3>
+                <div class="mapa-responsivo">
+                    <iframe src="https://google.com" width="100%" height="400" style="border:0;" allowfullscreen=""
+                        loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2027 Conferência de Jovens - Estaca Americana, SP.</p>
+        <p><small>Este site é uma iniciativa local e não é um site oficial de A Igreja de Jesus Cristo dos Santos dos
+                Últimos Dias.</small></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
