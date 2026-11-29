@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição - Conferência de Jovens 2027</title>
+    <link rel="stylesheet" href="inicial.css">
+</head>
+
+<body>
+
+    <!-- Barra de Navegação -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <span>Estaca Americana | Jovens 2027</span>
+            </div>
+            <button id="menu-toggle" aria-label="Abrir menu">☰</button>
+            <ul id="nav-links" class="nav-links">
+                <li><a href="index.html">Início</a></li>
+                <li><a href="local.html">Local</a></li>
+                <li><a href="inscricao.html" class="active">Inscrição</a></li>
+                <li><a href="perguntas.html">Perguntas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="pagina-interna">
+        <section class="form-container">
+            <h1>Formulário de Inscrição</h1>
+            <p class="subtitulo-form">Preencha seus dados com atenção para garantir sua participação na Conferência de
+                Jovens 2027.</p>
+
+            <form id="form-inscricao">
+                <!-- Dados Pessoais do Jovem -->
+                <fieldset>
+                    <legend>Dados do Jovem</legend>
+
+                    <div class="form-grupo-duplo">
+                        <div class="form-grupo">
+                            <label for="nome">Nome *</label>
+                            <input type="text" id="nome" name="nome" placeholder="Seu primeiro nome" required>
+                        </div>
+
+                        <div class="form-grupo">
+                            <label for="sobrenome">Sobrenome *</label>
+                            <input type="text" id="sobrenome" name="sobrenome" placeholder="Seu sobrenome completo"
+                                required>
+                        </div>
+                    </div>
+
+                    <div class="form-grupo-duplo">
+                        <div class="form-grupo">
+                            <label for="idade">Idade (ou idade que completará em 2027) *</label>
+                            <select id="idade" name="idade" required>
+                                <option value="" disabled selected>Selecione sua idade</option>
+                                <option value="14">14 anos (nascidos em 2013)</option>
+                                <option value="15">15 anos</option>
+                                <option value="16">16 anos</option>
+                                <option value="17">17 anos</option>
+                                <option value="18">18 anos</option>
+                            </select>
+                        </div>
+
+                        <div class="form-grupo">
+                            <label for="ala">Ala *</label>
+                            <select id="ala" name="ala" required>
+                                <option value="" disabled selected>Selecione sua Ala</option>
+                                <option value="Americana 1">Americana 1</option>
+                                <option value="Americana 2">Americana 2</option>
+                                <option value="Carioba">Carioba</option>
+                                <option value="Nova Odessa">Nova Odessa</option>
+                                <option value="Santa Bárbara">Santa Bárbara</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Botones tipo Radio: Rapaz / Moça -->
+                    <div class="form-grupo">
+                        <label>Organização / Sexo *</label>
+                        <div class="radio-grupo">
+                            <label class="radio-item">
+                                <input type="radio" name="genero" value="Rapaz" required>
+                                Rapaz (Homem)
+                            </label>
+                            <label class="radio-item">
+                                <input type="radio" name="genero" value="Moça" required>
+                                Moça (Mulher)
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-grupo-duplo">
+                        <div class="form-grupo">
+                            <label for="tel-jovem">Telefone / WhatsApp do Jovem *</label>
+                            <input type="tel" id="tel-jovem" name="tel-jovem" placeholder="(19) 99999-9999" required>
+                        </div>
+
+                        <div class="form-grupo">
+                            <label for="camiseta">Tamanho da Camiseta *</label>
+                            <select id="camiseta" name="camiseta" required>
+                                <option value="" disabled selected>Selecione o tamanho</option>
+                                <option value="PP">PP</option>
+                                <option value="P">P</option>
+                                <option value="M">M</option>
+                                <option value="G">G</option>
+                                <option value="GG">GG</option>
+                                <option value="XG">XG</option>
+                            </select>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <!-- Dados do Responsável -->
+                <fieldset>
+                    <legend>Dados do Responsável</legend>
+
+                    <div class="form-grupo">
+                        <label for="responsavel">Nome Completo do Pai, Mãe ou Responsável *</label>
+                        <input type="text" id="responsavel" name="responsavel" placeholder="Nome do responsável"
+                            required>
+                    </div>
+
+                    <div class="form-grupo">
+                        <label for="tel-responsavel">Telefone / WhatsApp do Responsável (Emergência) *</label>
+                        <input type="tel" id="tel-responsavel" name="tel-responsavel" placeholder="(19) 99999-9999"
+                            required>
+                    </div>
+                </fieldset>
+
+                <!-- Saúde e Alimentação -->
+                <fieldset>
+                    <legend>Saúde e Alimentação</legend>
+
+                    <div class="form-grupo">
+                        <label>É alérgico a algum medicamento? *</label>
+                        <div class="radio-grupo">
+                            <label class="radio-item">
+                                <input type="radio" name="alergia-med" value="Não" checked>
+                                Não
+                            </label>
+                            <label class="radio-item">
+                                <input type="radio" name="alergia-med" value="Sim">
+                                Sim
+                            </label>
+                        </div>
+                        <input type="text" id="qual-med" name="qual-med" placeholder="Se sim, qual medicamento?"
+                            class="input-condicional">
+                    </div>
+
+                    <div class="form-grupo">
+                        <label>Possui alergia ou restrição alimentar? *</label>
+                        <div class="radio-grupo">
+                            <label class="radio-item">
+                                <input type="radio" name="alergia-comida" value="Não" checked>
+                                Não
+                            </label>
+                            <label class="radio-item">
+                                <input type="radio" name="alergia-comida" value="Sim">
+                                Sim
+                            </label>
+                        </div>
+                        <input type="text" id="qual-comida" name="qual-comida"
+                            placeholder="Se sim, qual alimento? (Ex: lactose, glúten, amendoim)"
+                            class="input-condicional">
+                    </div>
+
+                    <div class="form-grupo">
+                        <label for="observacoes">Outras observações médicas ou necessidades especiais (Opcional)</label>
+                        <textarea id="observacoes" name="observacoes" rows="3"
+                            placeholder="Informe caso tome algum remédio contínuo ou precise de algum cuidado especial."></textarea>
+                    </div>
+                </fieldset>
+
+                <!-- Termo de Autorização -->
+                <div class="form-grupo checkbox-grupo">
+                    <label>
+                        <input type="checkbox" id="autorizacao" required>
+                        Declaro que meus pais ou responsáveis estão cientes e autorizam minha participação na
+                        Conferência de Jovens 2027. *
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-principal btn-enviar">Concluir Inscrição</button>
+            </form>
+
+            <!-- Mensaje de confirmación oculto hasta que envíen el formulario -->
+            <div id="mensagem-sucesso" class="sucesso-box" style="display: none;">
+                <h2>🎉 Inscrição realizada com sucesso!</h2>
+                <p id="resumo-inscricao"></p>
+                <a href="index.html" class="btn-secundario">Voltar para o Início</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2027 Conferência de Jovens - Estaca Americana, SP.</p>
+        <p><small>Este site é uma iniciativa local e não é um site oficial de A Igreja de Jesus Cristo dos Santos dos
+                Últimos Dias.</small></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

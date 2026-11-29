@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conferência de Jovens 2027 - Estaca Americana</title>
+    <!-- Enlace futuro al CSS -->
+    <link rel="stylesheet" href="inicial.css">
+</head>
+
+<body>
+
+    <!-- Barra de Navegación -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <span>Estaca Americana | Jovens 2027</span>
+            </div>
+            <button id="menu-toggle" aria-label="Abrir menu">☰</button>
+            <ul id="nav-links" class="nav-links">
+                <li><a href="index.html" class="active">Início</a></li>
+                <li><a href="local.html">Local</a></li>
+                <li><a href="inscricao.html">Inscrição</a></li>
+                <li><a href="perguntas.html">Perguntas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sección Principal / Bienvenida (Hero) -->
+    <main>
+        <section id="boas-vindas" class="hero">
+            <!-- Contenedor exclusivo para el banner sin recortes -->
+            <div class="hero-banner-container">
+                <img src="imagens/alegrarse_em_cristo.jpeg" alt="Alegrar-se em Cristo - Filipenses 4:4"
+                    class="hero-img">
+            </div>
+
+            <!-- Contador regresivo dinámico controlado por JS -->
+            <div class="contador-container">
+                <p>Faltam apenas:</p>
+                <div id="contador">Carregando contagem regressiva...</div>
+            </div>
+
+            <!-- Contenido de bienvenida debajo del banner -->
+            <div class="hero-content">
+                <p class="igreja-nome">A Igreja de Jesus Cristo dos Santos dos Últimos Dias</p>
+                <h1>Conferência de Jovens 2027</h1>
+                <h2>Estaca Americana - SP</h2>
+                <p class="data-evento"><strong>Data: 06 de Fevereiro de 2027</strong></p>
+                <p class="mensagem-boas-vindas">
+                    Bem-vindos! Preparem-se para dias inesquecíveis de aprendizado, amizade, música e fortalecimento
+                    espiritual. Este é o seu momento de se aproximar mais de Cristo e criar memórias para toda a vida.
+                </p>
+                <a href="inscricao.html" class="btn-principal">Faça sua Inscrição Agora</a>
+            </div>
+        </section>
+
+
+        <!-- Sección: ¿Por qué asistir? -->
+        <section id="por-que-participar" class="beneficios">
+            <h2>Por que você deve participar?</h2>
+            <div class="cards-container">
+                <div class="card">
+                    <h3>Fortalecimento Espiritual</h3>
+                    <p>Sinta o Espírito através de devocionais inspiradores, aulas dinâmicas e momentos de reflexão
+                        pessoal.</p>
+                </div>
+                <div class="card">
+                    <h3>Novas Amizades</h3>
+                    <p>Conheça outros jovens da Estaca Americana que compartilham os mesmos valores e padrões que você.
+                    </p>
+                </div>
+                <div class="card">
+                    <h3>Diversão e Atividades</h3>
+                    <p>Participe de jogos, dinâmicas em grupo, danças e atividades preparadas especialmente para vocês.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección: Requisitos de Edad / Público -->
+        <section id="quem-pode-ir" class="requisitos">
+            <h2>Quem pode participar?</h2>
+            <div class="info-idade">
+                <p><strong>Rapazes e Moças de 14 a 18 anos</strong></p>
+                <p>Inclui todos os jovens que <strong>completam 14 anos ao longo de 2027</strong> (mesmo que ainda
+                    tenham 13 anos na data do evento).</p>
+            </div>
+
+
+
+            <div class="cta-final">
+                <p>Não fique de fora desta experiência incrível!</p>
+                <a href="inscricao.html" class="btn-secundario">Garantir minha vaga</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2027 Conferência de Jovens - Estaca Americana, SP.</p>
+        <p><small>Este site é uma iniciativa local e não é um site oficial de A Igreja de Jesus Cristo dos Santos dos
+                Últimos Dias.</small></p>
+    </footer>
+
+    <!-- Enlace al JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>

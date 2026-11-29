@@ -1,0 +1,438 @@
+/* Reset básico y tipografía */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Barra de Navegación */
+header {
+    background-color: #0b2545;
+    color: white;
+    padding: 1rem 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+    letter-spacing: 0.5px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #f4a261;
+}
+
+#menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+/* =========================================
+   SECCIÓN HERO (BANNER COMPLETO SIN CORTES)
+   ========================================= */
+.hero {
+    background-color: #f4f6f9;
+    text-align: center;
+    padding-bottom: 50px;
+}
+
+/* Caja que contiene el banner completo */
+.hero-banner-container {
+    width: 100%;
+    background-color: #ffffff;
+    /* Fondo blanco para integrarse con tu imagen */
+    padding: 30px 20px;
+    border-bottom: 4px solid #d4a359;
+    /* Línea dorada combinando con el templo */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.hero-img {
+    width: 100%;
+    max-width: 900px;
+    /* Tamaño ideal en pantallas grandes */
+    height: auto;
+    /* Mantiene la proporción exacta sin cortar nada */
+    display: block;
+    margin: 0 auto;
+}
+
+/* Contenido de bienvenida debajo del banner */
+.hero-content {
+    max-width: 800px;
+    margin: 40px auto 0 auto;
+    padding: 0 20px;
+    color: #0b2545;
+}
+
+.igreja-nome {
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    color: #555;
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-size: 2.8rem;
+    margin-bottom: 8px;
+    line-height: 1.2;
+    color: #0b2545;
+}
+
+.hero h2 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #b8863b;
+    /* Tono dorado elegante */
+    margin-bottom: 18px;
+}
+
+.data-evento {
+    font-size: 1.15rem;
+    background-color: #0b2545;
+    color: #ffffff;
+    display: inline-block;
+    padding: 8px 22px;
+    border-radius: 25px;
+    margin-bottom: 20px;
+}
+
+.mensagem-boas-vindas {
+    font-size: 1.15rem;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+
+/* Botones */
+.btn-principal,
+.btn-secundario {
+    display: inline-block;
+    background-color: #e76f51;
+    color: white;
+    padding: 15px 32px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-principal:hover,
+.btn-secundario:hover {
+    background-color: #d65a3c;
+    transform: translateY(-2px);
+}
+
+/* Sección: Por que participar */
+.beneficios {
+    padding: 60px 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.beneficios h2 {
+    font-size: 2rem;
+    color: #0b2545;
+    margin-bottom: 40px;
+}
+
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    color: #1d4e89;
+    margin-bottom: 15px;
+}
+
+/* Sección: Quem pode participar + Contador */
+.requisitos {
+    background-color: #e9ecef;
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.requisitos h2 {
+    font-size: 2rem;
+    color: #0b2545;
+    margin-bottom: 20px;
+}
+
+.info-idade {
+    max-width: 650px;
+    margin: 0 auto 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 6px solid #1d4e89;
+}
+
+.contador-container {
+    margin: 30px auto;
+}
+
+#contador {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #e76f51;
+    margin-top: 10px;
+}
+
+.cta-final p {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+/* Pie de página */
+footer {
+    background-color: #0b2545;
+    color: #ccc;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 0.9rem;
+}
+
+footer small {
+    display: block;
+    margin-top: 8px;
+    color: #999;
+}
+
+/* Responsivo para celulares */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    #menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        background-color: #0b2545;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 100%;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+}
+
+/* =========================================
+   ESTILOS DEL FORMULARIO DE INSCRIPCIÓN
+   ========================================= */
+.pagina-interna {
+    padding: 40px 5%;
+    min-height: 80vh;
+}
+
+.form-container {
+    max-width: 750px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.form-container h1 {
+    color: #0b2545;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.subtitulo-form {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+fieldset {
+    border: 1px solid #dce1e7;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 25px;
+}
+
+legend {
+    font-weight: bold;
+    color: #0b2545;
+    padding: 0 10px;
+    font-size: 1.1rem;
+}
+
+.form-grupo {
+    margin-bottom: 18px;
+}
+
+.form-grupo-duplo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #333;
+    font-size: 0.95rem;
+}
+
+input[type="text"],
+input[type="tel"],
+select,
+textarea {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #0b2545;
+}
+
+/* Estilo para botones tipo Radio */
+.radio-grupo {
+    display: flex;
+    gap: 25px;
+    margin-top: 8px;
+}
+
+.radio-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.radio-item input[type="radio"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #0b2545;
+    cursor: pointer;
+}
+
+.input-condicional {
+    margin-top: 10px;
+}
+
+.checkbox-grupo label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.checkbox-grupo input[type="checkbox"] {
+    margin-top: 4px;
+    width: 18px;
+    height: 18px;
+    accent-color: #0b2545;
+}
+
+.btn-enviar {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-size: 1.15rem;
+}
+
+.sucesso-box {
+    text-align: center;
+    padding: 30px;
+    background-color: #e8f5e9;
+    border: 2px solid #4caf50;
+    border-radius: 10px;
+    color: #1b5e20;
+}
+
+.sucesso-box h2 {
+    margin-bottom: 15px;
+}
+
+.sucesso-box p {
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+}
+
+@media (max-width: 600px) {
+    .form-grupo-duplo {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .form-container {
+        padding: 20px;
+    }
+}
