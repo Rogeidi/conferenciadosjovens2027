@@ -37,6 +37,17 @@ header {
     letter-spacing: 0.5px;
 }
 
+.logo a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.logo a:hover {
+    color: #f4a261;
+}
+
+
 .nav-links {
     list-style: none;
     display: flex;
