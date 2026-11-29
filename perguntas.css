@@ -1,0 +1,144 @@
+/* =========================================
+   ESTILOS DE LA PÁGINA DE PREGUNTAS (perguntas.html)
+   ========================================= */
+.faq-container {
+    max-width: 850px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.faq-container h1 {
+    color: #0b2545;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.faq-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+/* Tarjeta desplegable (Acordeón) */
+.faq-item {
+    border: 1px solid #dce1e7;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color: #f8f9fa;
+    transition: box-shadow 0.2s;
+}
+
+.faq-item[open] {
+    border-color: #0b2545;
+    box-shadow: 0 4px 10px rgba(11, 37, 69, 0.08);
+}
+
+.faq-pergunta {
+    padding: 18px 20px;
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: #0b2545;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+}
+
+/* Quitar flecha por defecto en Chrome/Safari */
+.faq-pergunta::-webkit-details-marker {
+    display: none;
+}
+
+/* Ícono + y - dinámico */
+.faq-pergunta::after {
+    content: "+";
+    font-size: 1.5rem;
+    color: #d4a359;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+.faq-item[open] .faq-pergunta::after {
+    content: "−";
+    color: #e76f51;
+}
+
+.faq-pergunta:hover {
+    background-color: #f1f4f8;
+}
+
+.faq-resposta {
+    padding: 18px 20px;
+    border-top: 1px solid #e9ecef;
+    color: #333;
+    line-height: 1.65;
+    background-color: #fafbfc;
+}
+
+.faq-resposta p {
+    margin-bottom: 10px;
+}
+
+.faq-resposta p:last-child {
+    margin-bottom: 0;
+}
+
+.faq-resposta ul {
+    margin: 10px 0 10px 22px;
+}
+
+.faq-resposta li {
+    margin-bottom: 6px;
+}
+
+.faq-resposta a {
+    color: #1d4e89;
+    text-decoration: underline;
+}
+
+.btn-faq {
+    display: inline-block;
+    margin-top: 10px;
+    background-color: #e76f51;
+    color: #ffffff !important;
+    text-decoration: none !important;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+.btn-faq:hover {
+    background-color: #d65a3c;
+}
+
+/* Caja inferior de dudas extra */
+.faq-contato {
+    text-align: center;
+    background-color: #eef3f8;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 6px solid #0b2545;
+}
+
+.faq-contato h3 {
+    color: #0b2545;
+    margin-bottom: 8px;
+}
+
+@media (max-width: 600px) {
+    .faq-container {
+        padding: 20px;
+    }
+
+    .faq-pergunta {
+        font-size: 1rem;
+        padding: 15px;
+    }
+}
