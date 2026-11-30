@@ -47,7 +47,6 @@ header {
     color: #f4a261;
 }
 
-
 .nav-links {
     list-style: none;
     display: flex;
@@ -88,19 +87,15 @@ header {
 .hero-banner-container {
     width: 100%;
     background-color: #ffffff;
-    /* Fondo blanco para integrarse con tu imagen */
     padding: 30px 20px;
     border-bottom: 4px solid #d4a359;
-    /* Línea dorada combinando con el templo */
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
 }
 
 .hero-img {
     width: 100%;
     max-width: 900px;
-    /* Tamaño ideal en pantallas grandes */
     height: auto;
-    /* Mantiene la proporción exacta sin cortar nada */
     display: block;
     margin: 0 auto;
 }
@@ -133,7 +128,6 @@ header {
     font-size: 1.5rem;
     font-weight: 500;
     color: #b8863b;
-    /* Tono dorado elegante */
     margin-bottom: 18px;
 }
 
@@ -153,6 +147,13 @@ header {
     color: #333;
 }
 
+/* Contenedor de botones juntos */
+.hero-botoes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
 
 /* Botones */
 .btn-principal,
@@ -264,14 +265,20 @@ footer small {
     color: #999;
 }
 
-/* Responsivo para celulares */
+/* Responsivo para celulares (Menú hamburguesa a la izquierda) */
 @media (max-width: 768px) {
     .hero h1 {
         font-size: 2.2rem;
     }
 
+    .navbar {
+        justify-content: flex-start;
+        gap: 15px;
+    }
+
     #menu-toggle {
         display: block;
+        order: -1;
     }
 
     .nav-links {
@@ -280,7 +287,7 @@ footer small {
         background-color: #0b2545;
         position: absolute;
         top: 60px;
-        right: 0;
+        left: 0;
         width: 100%;
         padding: 20px;
         text-align: center;
@@ -447,4 +454,3 @@ textarea:focus {
         padding: 20px;
     }
 }
-
